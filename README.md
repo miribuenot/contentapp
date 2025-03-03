@@ -1,3 +1,3 @@
 # Clase contentApp
 
-Repositorio de plantilla para el ejercicio "Clase contentAPP". Recuerda que puedes consultar su enunciado en la guía de estudio (programa) de la asignatura.
+Solución al ejercicio 19.1 de la asognatura Sistemas y Aplicaciones Telemáticas.
