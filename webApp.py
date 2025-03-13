@@ -38,4 +38,4 @@ class webApp:
 
 
 if __name__ == "__main__":
-    app = WebApp("localhost", 1234)
+    app = webApp("localhost", 1234)
